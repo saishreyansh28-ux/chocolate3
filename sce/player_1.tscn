@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://coys7xjskcrs4"]
+
+[ext_resource type="Script" uid="uid://3tuk4uo0gdun" path="res://code/player_1.gd" id="1_4iapf"]
+[ext_resource type="PackedScene" uid="uid://l4e5s133gjpy" path="res://assets/bunny/Bunny.fbx" id="1_tnj8y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_crx7y"]
+size = Vector3(0.26409912, 0.45959473, 0.17755127)
+
+[node name="player1" type="CharacterBody3D" unique_id=1049829237]
+script = ExtResource("1_4iapf")
+
+[node name="Bunny" parent="." unique_id=2017323899 instance=ExtResource("1_tnj8y")]
+transform = Transform3D(-10, 0, 8.742278e-07, 0, 10, 0, -8.742278e-07, 0, -10, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=494110575]
+transform = Transform3D(1, 0, 0, 0, 0.9841112, -0.17755333, 0, 0.17755333, 0.9841112, -0.019622803, -0.047388542, -0.05286506)
+shape = SubResource("BoxShape3D_crx7y")
+
+[node name="camera" type="Node3D" parent="." unique_id=1674165096]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="camera" unique_id=1188530175]
+
+[node name="Camera3D" type="Camera3D" parent="camera" unique_id=158217040]
+transform = Transform3D(-0.9999619, -0.002913311, 0.008226928, 0, 0.9426414, 0.33380714, -0.008727527, 0.33379441, -0.9426055, 0.0345068, 0.3010894, -0.32588506)

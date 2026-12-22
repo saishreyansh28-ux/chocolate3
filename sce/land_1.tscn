@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cbowaqm5rcrr5"]
+
+[ext_resource type="PackedScene" uid="uid://cfhj523k7w2vn" path="res://sce/model_hazelnuts_chocolate_bar_20200413143850137.res" id="1_j0cde"]
+[ext_resource type="PackedScene" uid="uid://coys7xjskcrs4" path="res://sce/player_1.tscn" id="2_xgpmm"]
+
+[node name="land1" type="Node3D" unique_id=375588729]
+
+[node name="ModelHazelnutsChocolateBar20200413143850137" parent="." unique_id=1206966612 instance=ExtResource("1_j0cde")]
+transform = Transform3D(0.90511143, 0, -0.42517444, 0, 1, 0, 0.42517444, 0, 0.90511143, -28.654545, 19.36257, -17.005558)
+
+[node name="ModelHazelnutsChocolateBar20200413143850138" parent="ModelHazelnutsChocolateBar20200413143850137" unique_id=432268522 instance=ExtResource("1_j0cde")]
+transform = Transform3D(0.99932617, 0.03670611, 0.00031659007, -0.03670611, 0.99917734, 0.01724263, 0.00031653047, -0.017242631, 0.9998513, 43.959015, 0, 62.986732)
+
+[node name="ModelHazelnutsChocolateBar20200413143850139" parent="ModelHazelnutsChocolateBar20200413143850137" unique_id=79881638 instance=ExtResource("1_j0cde")]
+transform = Transform3D(-2.9802322e-08, 0, 0.9999999, 0, 1, 0, -1.0000001, 0, -2.9802322e-08, 105.60363, 0, 0.16850948)
+
+[node name="ModelHazelnutsChocolateBar20200413143850140" parent="ModelHazelnutsChocolateBar20200413143850137" unique_id=34471963 instance=ExtResource("1_j0cde")]
+transform = Transform3D(-2.9802322e-08, 0, 0.9999999, 0, 1, 0, -1.0000001, 0, -2.9802322e-08, 63.201584, 0, -81.59934)
+
+[node name="ModelHazelnutsChocolateBar20200413143850141" parent="ModelHazelnutsChocolateBar20200413143850137" unique_id=1882905393 instance=ExtResource("1_j0cde")]
+transform = Transform3D(-0.99986273, 0, 0.016572535, 0, 1, 0, -0.016572475, 0, -0.99986255, -34.0746, 0, -53.65006)
+
+[node name="player1" parent="." unique_id=1049829237 instance=ExtResource("2_xgpmm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1425700093]
+transform = Transform3D(-0.9659258, 0.25881904, 0, -0.25881904, -0.9659258, 0, 0, 0, 1, -21.71345, 69.95123, 39.912292)
+light_energy = 10.271
+light_angular_distance = 32.8
+shadow_enabled = true
+shadow_bias = 5.707
+shadow_reverse_cull_face = true
+directional_shadow_mode = 0
