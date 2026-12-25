@@ -32,7 +32,7 @@ Some eggs are hidden in places you might not expect, so keep exploring!
 
 ## Play the Game
 
-[Play Chocolate3](https://saishreyansh28-ux.github.io/chocolate3/)
+[Play Chocolate3](https://wnxvra.itch.io/bunny-wants-easter-eggs)
 
 ## Development
 
